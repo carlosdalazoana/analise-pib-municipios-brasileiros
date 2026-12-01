@@ -54,13 +54,13 @@ diferenças regionais, concentração municipal e composição setorial.
 
 ## Dashboard
 
-**Looker Studio:** [Adicionar link do dashboard]
+**Looker Studio:** [https://datastudio.google.com/s/rFLSzFhgN1Q]
 
 ## Relatório completo
 
 Consulte o arquivo `relatorio_projeto.md` neste repositório.
 
 ## Autor
-
+Carlos Dalazoana
 Projeto desenvolvido para conclusão do curso de Analista de Dados da EBAC.
 
