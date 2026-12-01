@@ -236,5 +236,10 @@ e a construção de um dashboard interativo.
 
 ## 7. Referência
 
-Instituto Brasileiro de Geografia e Estatística (IBGE).
-PIB dos Municípios — base de dados 2010–2023.
+INSTITUTO BRASILEIRO DE GEOGRAFIA E ESTATÍSTICA (IBGE).
+Produto Interno Bruto dos Municípios — Base de dados 2010–2023.
+
+Disponível em:
+https://www.ibge.gov.br/estatisticas/economicas/contas-nacionais/9088-produto-interno-bruto-estadual.html
+
+Acesso em: 1 dez. 2026.
